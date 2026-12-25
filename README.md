@@ -1,44 +1,43 @@
-### Olá! Eu sou o Galileo Guilherme 👋
+# Olá! Eu sou o Galileo Guilherme Silva 👋
 
-**Quality Assurance Tech Lead | Estrategista de Qualidade & BDD**  
-Recife - PE | galileoguilherme@outlook.com  
+**QA | Automação de Testes**
 
-Um entusiasta da qualidade de software com vasta experiência em testes funcionais, integração e regressão. Destaco-me na automação com Cypress e testes de performance. Minha habilidade em documentação, modelagem ágil e engenharia de requisitos é focada em assegurar a excelência e a usabilidade em cada entrega.
+📍 Recife-PE · ✉️ [galileoguilherme@outlook.com](mailto:galileoguilherme@outlook.com) · [LinkedIn](https://www.linkedin.com/in/galileo-guilherme-01996693) · [Portfólio](https://portfolio-omega-six-18.vercel.app)
 
----
+## Sobre mim
 
-### 💼 Experiência Profissional
+Sou profissional de QA e automação de testes, com cerca de 5 anos de experiência em QA/automação e 1,5 ano de experiência anterior com desenvolvimento front-end em Vue e React. Essa vivência no front-end me ajuda a testar com mais contexto sobre como as aplicações são construídas e onde os problemas costumam aparecer.
 
-**SGA - Software Gaming Architects** *(Janeiro de 2022 - Presente)*  
-*Atuação inicial como Desenvolvedor Front-End, migrando estrategicamente para a liderança técnica em Qualidade de Software.*
+## Experiência
 
-- **Automação de Impacto:** Estruturei a arquitetura de automação de testes utilizando **Cypress**, o que resultou em uma **redução de 90% no tempo de execução** dos testes manuais.
-- **Cobertura de Código:** Elevei a cobertura de testes da plataforma em **85%**, garantindo maior confiabilidade nas esteiras de deploy.
-- **Bagagem Técnica:** Soma de mais de 20 anos de experiência prévia no setor de tecnologia e telecomunicações, trazendo uma visão holística e proativa para a resolução de problemas complexos de infraestrutura e arquitetura.
+### SGA — Software Gaming Architects (janeiro de 2022 – setembro de 2026)
 
----
+- Comecei na empresa atuando com desenvolvimento front-end e migrei para QA/automação.
+- Estruturei a automação de testes com Cypress a partir do zero e, depois, conduzi a evolução dessa base para Playwright.
+- Organizei os testes com Page Object Model (POM), buscando suítes mais legíveis e fáceis de manter.
+- Integrei a execução dos testes ao CI, com relatórios enviados para Slack e e-mail.
+- Atuei também com testes de APIs REST e com a liderança de uma equipe de QAs, apoiando a organização do trabalho e a evolução das práticas de qualidade.
 
-### 🎓 Formação Acadêmica & Especializações
+## Stack
 
-- **Pós-Graduação em Engenharia de Software** com Ênfase em Qualidade e Teste de Software – **Universidade Unopar** (2023)
-- **MBA em Segurança da Informação** – **Faculdade Descomplica** (2023)
-- **Especialização Profissional em QA e Teste de Software** – **Faculdade Vincit** (2025)
-- **Tecnólogo em Análise e Desenvolvimento de Sistemas** – **Universidade Joaquim Nabuco** (2022)
+Cypress · Playwright · TypeScript · Robot Framework · Selenium · Karate DSL · Jest · APIs REST · CI/CD · IA/LLMs · React · Vue
 
----
+## Projetos em destaque
 
-### 🚀 Principais Projetos
+- [Automation-E2E-API-Tests-Cypress](https://github.com/GalileoGuilherme/Automation-E2E-API-Tests-Cypress) — testes E2E e de API com Cypress.
+- [qa-automation-lab-playwright](https://github.com/GalileoGuilherme/qa-automation-lab-playwright) — laboratório de automação com Playwright.
+- [robot-qa-lab](https://github.com/GalileoGuilherme/robot-qa-lab) — laboratório de testes com Robot Framework.
+- [karate-api-automation-lab](https://github.com/GalileoGuilherme/karate-api-automation-lab) — automação de testes de API com Karate DSL.
+- [portfolio-qa-automation](https://github.com/GalileoGuilherme/portfolio-qa-automation) — meu portfólio de QA e automação.
+- [cypress-ai-bot-starter](https://github.com/GalileoGuilherme/cypress-ai-bot-starter) — projeto inicial de automação com Cypress e IA.
 
-- **[Automation-E2E-API-Tests-Cypress](https://github.com/GalileoGuilherme/Automation-E2E-API-Tests-Cypress):** Framework completo de automação cobrindo fluxos de ponta a ponta (E2E) e validações robustas de camadas de API Restful.
-- **[DevFólio](https://github.com/GalileoGuilherme):** Projeto de portfólio modularizado construído em React, utilizando componentização avançada e técnicas responsivas com Bootstrap.
+## Formação
 
----
+- Engenharia de Software — Uninter (2025–2028)
+- Pós-graduação em Teste de Software — Uninter (2024–2025)
+- Análise e Desenvolvimento de Sistemas — Uninassau (2021–2023)
+- Certificação Scrum Fundamentals (SFC) — ScrumStudy
 
-### 📊 Tecnologias mais utilizadas nos projetos
+## Contato
 
-| Linguagem | Porcentagem | Barra de Uso |
-| :--- | :--- | :--- |
-| **JavaScript** | 62.4% | 🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩🟩 |
-| **TypeScript** | 21.8% | 🟦🟦🟦🟦 |
-| **Python** | 10.3% | 🟨🟨 |
-| **Outros (C#, SQL)** | 5.5% | 🟧 |
+Você pode falar comigo pelo e-mail [galileoguilherme@outlook.com](mailto:galileoguilherme@outlook.com), pelo [LinkedIn](https://www.linkedin.com/in/galileo-guilherme-01996693) ou conhecer meu trabalho no [portfólio](https://portfolio-omega-six-18.vercel.app).
