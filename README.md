@@ -6,7 +6,7 @@
 
 ## Sobre mim
 
-Sou profissional de QA e automação de testes, com cerca de 5 anos de experiência em QA/automação e 1,5 ano de experiência anterior com desenvolvimento front-end em Vue e React. Essa vivência no front-end me ajuda a testar com mais contexto sobre como as aplicações são construídas e onde os problemas costumam aparecer.
+Sou um profissional altamente experiente em qualidade de software e automação de testes, com uma base sólida de desenvolvimento front-end com Vue e React. Essa vivência no front-end me ajuda a testar com mais contexto sobre como as aplicações são construídas e onde os problemas costumam aparecer.
 
 ## Experiência
 
